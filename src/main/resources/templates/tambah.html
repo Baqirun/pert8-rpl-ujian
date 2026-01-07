@@ -1,9 +1,0 @@
-<h1>Tambah Produk</h1>
-<form th:action="@{/simpan}" th:object="${produk}" method="post">
-    <input type="hidden" th:field="*{id}">
-
-    Nama: <input type="text" th:field="*{nama}" required><br>
-    Harga: <input type="number" th:field="*{harga}" required><br>
-    <button type="submit">Simpan</button>
-</form>
-<a href="/">Kembali</a>

@@ -12,7 +12,7 @@
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<maven.compiler.release>25</maven.compiler.release>
 		<java.version>25</java.version>
-		<exec.mainClass>com.gunadarma.rpl.SpringBootApp</exec.mainClass>
+		<exec.mainClass>com.gunadarma.rpl.TokoApplication</exec.mainClass>
 	</properties>
 	<groupId>com.gunadarma.rpl</groupId>
 	<artifactId>rpl</artifactId>
@@ -45,7 +45,12 @@
             <artifactId>h2</artifactId>
             <scope>runtime</scope>
         </dependency>
-    </dependencies>
+		<dependency>
+			<groupId>org.projectlombok</groupId>
+			<artifactId>lombok</artifactId>
+			<scope>provided</scope>
+		</dependency>
+	</dependencies>
 
 	<build>
 		<plugins>
