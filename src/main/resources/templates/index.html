@@ -1,0 +1,19 @@
+<h1>Daftar Produk Toko</h1>
+<a href="/tambah">Tambah Produk Baru</a>
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Nama</th>
+        <th>Harga</th>
+        <th>Aksi</th>
+    </tr>
+    <tr th:each="p : ${listProduk}">
+        <td th:text="${p.id}"></td>
+        <td th:text="${p.nama}"></td>
+        <td th:text="${p.harga}"></td>
+        <td>
+            <a th:href="@{'/edit/' + ${p.id}}">Edit</a> |
+            <a th:href="@{'/hapus/' + ${p.id}}" onclick="return confirm('Yakin hapus?')">Hapus</a>
+        </td>
+    </tr>
+</table>
