@@ -14,7 +14,6 @@ public class TokoApplication {
 				.headless(false)
 				.run(args);
 
-		// Jalankan Frame Swing
 		EventQueue.invokeLater(() -> {
 			TokoFrame frame = ctx.getBean(TokoFrame.class);
 			frame.init();
